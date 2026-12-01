@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A responsive single-page application simulation." />
+  <title>FlowSpace | SPA Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" data-link aria-label="FlowSpace home">
+      <span class="brand-mark">F</span><span>FlowSpace</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" id="navigation" aria-label="Main navigation">
+      <a href="/" data-link>Home</a>
+      <a href="/features" data-link>Features</a>
+      <a href="/about" data-link>About</a>
+      <a href="/contact" data-link>Contact</a>
+    </nav>
+    <a class="header-cta" href="/contact" data-link>Get in touch <span>↗</span></a>
+  </header>
+
+  <main id="app" class="main-content" tabindex="-1" aria-live="polite">
+    <section class="loading-state"><span class="loader"></span> Loading application…</section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> FlowSpace</span>
+    <span>Designed as a client-side SPA simulation</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
